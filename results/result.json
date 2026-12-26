@@ -1,0 +1,17 @@
+{
+ "name": "phys_pinn",
+ "group": "PHYS",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the reference",
+ "metric": "relative L2 error (lower is better)",
+ "value": 0.0155,
+ "chance": 0.912,
+ "first10_loss": 0.04244,
+ "last10_loss": 3e-05,
+ "gpu_h": 0.022,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 15:10",
+ "notes": "Physics-informed neural network (Raissi et al. 2019), own PyTorch code, 8 x 20 tanh network, 100 initial / boundary points, 10000 collocation points, Adam; 256 x 99 evaluation points; seed 777"
+}
